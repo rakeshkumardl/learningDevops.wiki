@@ -1,0 +1,1 @@
+DevOps is the acronyms of Developer and Operations.
